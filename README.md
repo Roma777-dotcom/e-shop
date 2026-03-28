@@ -108,6 +108,7 @@ python manage.py createsuperuser
 ```bash
 python create_superuser.py
 ```
+- email= `admin@shopstore.ru `
 - Логин: `admin`
 - Пароль: `admin12345`
 
